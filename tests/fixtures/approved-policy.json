@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "kind": "policy",
+  "policy": {
+    "classificationApproved": true,
+    "locationRegionMap": {
+      "US": "US",
+      "Canada": "Canada",
+      "Mexico": "Mexico",
+      "LATAM": "LATAM"
+    },
+    "trainingStages": {
+      "notStarted": [
+        "Not Started"
+      ],
+      "inProgress": [
+        "In Progress"
+      ],
+      "nearCompletion": [
+        "Near Completion"
+      ]
+    },
+    "revenueOutlook": {
+      "meetTolerancePct": 5,
+      "approvalRef": "SYN-APPROVAL-OUTLOOK"
+    },
+    "gapThresholds": {
+      "coveredMin": 0,
+      "tightMin": -1,
+      "approvalRef": "SYN-APPROVAL-GAP"
+    },
+    "availableStatuses": [
+      "Bench"
+    ],
+    "eligibleDemandStages": [
+      "Open"
+    ],
+    "severities": {
+      "*": "blocking"
+    },
+    "metricOwners": {
+      "total_population": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "population_classification": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "population_share": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "hired_upskilled": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "qtd_revenue": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "remaining_confirmed": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "remaining_weighted": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "qe_forecast": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "revenue_target": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "forecast_gap": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "revenue_outlook": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "staffed": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "available": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "open_demand": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "becoming_available_90": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "supply_gap": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "training_target": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      },
+      "training_stage_counts": {
+        "owner": "Synthetic Owner",
+        "approvalRef": "SYN-APPROVAL"
+      }
+    },
+    "publishableWarningRules": []
+  }
+}

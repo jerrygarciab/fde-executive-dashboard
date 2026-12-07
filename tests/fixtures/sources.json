@@ -1,0 +1,624 @@
+{
+  "notice": "SYNTHETIC TEST DATA - NOT PRODUCTION DATA",
+  "documents": [
+    {
+      "schemaVersion": 1,
+      "kind": "source-load",
+      "sourceLoad": {
+        "id": "syn-src-0-a",
+        "sourceName": "Weekly HR Report",
+        "domains": [
+          "people"
+        ],
+        "sourceFileId": "synthetic-source-0-a.xlsx",
+        "reportingDate": "2026-12-04",
+        "loadTime": "2026-12-04T20:00:00Z",
+        "sourceStatus": "loaded",
+        "validationResult": {
+          "recordCount": 12,
+          "issues": []
+        },
+        "retainedSourceReference": null
+      },
+      "records": {
+        "people": [
+          {
+            "eid": "SYN-001",
+            "name": "Synthetic Person 1",
+            "classification": "FDE",
+            "hiringPath": "Hired",
+            "level": "L5",
+            "location": "US",
+            "region": "US",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-002",
+            "name": "Synthetic Person 2",
+            "classification": "FDE",
+            "hiringPath": "Hired",
+            "level": "L6",
+            "location": "US",
+            "region": "US",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-003",
+            "name": "Synthetic Person 3",
+            "classification": "FDE",
+            "hiringPath": "Upskilled",
+            "level": "L5",
+            "location": "US",
+            "region": "US",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-004",
+            "name": "Synthetic Person 4",
+            "classification": "AI Native",
+            "hiringPath": "Hired",
+            "level": "L5",
+            "location": "US",
+            "region": "US",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-005",
+            "name": "Synthetic Person 5",
+            "classification": "FDE",
+            "hiringPath": "Hired",
+            "level": "L6",
+            "location": "Canada",
+            "region": "Canada",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-006",
+            "name": "Synthetic Person 6",
+            "classification": "AI Native",
+            "hiringPath": "Upskilled",
+            "level": "L5",
+            "location": "Canada",
+            "region": "Canada",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-007",
+            "name": "Synthetic Person 7",
+            "classification": "AI Native",
+            "hiringPath": "Hired",
+            "level": "L6",
+            "location": "Canada",
+            "region": "Canada",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-008",
+            "name": "Synthetic Person 8",
+            "classification": "FDE",
+            "hiringPath": "Upskilled",
+            "level": "L5",
+            "location": "Mexico",
+            "region": "Mexico",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-009",
+            "name": "Synthetic Person 9",
+            "classification": "AI Native",
+            "hiringPath": "Hired",
+            "level": "L5",
+            "location": "Mexico",
+            "region": "Mexico",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-010",
+            "name": "Synthetic Person 10",
+            "classification": "FDE",
+            "hiringPath": "Hired",
+            "level": "L6",
+            "location": "Mexico",
+            "region": "Mexico",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-011",
+            "name": "Synthetic Person 11",
+            "classification": "AI Native",
+            "hiringPath": "Upskilled",
+            "level": "L5",
+            "location": "LATAM",
+            "region": "LATAM",
+            "hrStatus": "Active"
+          },
+          {
+            "eid": "SYN-012",
+            "name": "Synthetic Person 12",
+            "classification": "FDE",
+            "hiringPath": "Hired",
+            "level": "L5",
+            "location": "LATAM",
+            "region": "LATAM",
+            "hrStatus": "Active"
+          }
+        ],
+        "staffing": [],
+        "demand": [],
+        "training": [],
+        "revenue": []
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "kind": "source-load",
+      "sourceLoad": {
+        "id": "syn-src-1-a",
+        "sourceName": "FY27 Digital Core Staffing & Demand Tracker",
+        "domains": [
+          "staffing",
+          "demand"
+        ],
+        "sourceFileId": "synthetic-source-1-a.xlsx",
+        "reportingDate": "2026-12-04",
+        "loadTime": "2026-12-04T20:00:00Z",
+        "sourceStatus": "loaded",
+        "validationResult": {
+          "recordCount": 17,
+          "issues": []
+        },
+        "retainedSourceReference": null
+      },
+      "records": {
+        "people": [],
+        "staffing": [
+          {
+            "personEid": "SYN-001",
+            "staffingStatus": "Staffed",
+            "assignmentId": "ASG-SYN-001",
+            "client": "Client X",
+            "project": "Project A",
+            "start": "2026-10-01",
+            "end": "2027-03-31",
+            "allocation": 100,
+            "availabilityDate": "2027-03-31",
+            "availableFte": 0,
+            "benchDays": 0
+          },
+          {
+            "personEid": "SYN-002",
+            "staffingStatus": "Staffed",
+            "assignmentId": "ASG-SYN-002",
+            "client": "Client Y",
+            "project": "Project B",
+            "start": "2026-10-01",
+            "end": "2027-02-15",
+            "allocation": 50,
+            "availabilityDate": "2027-02-15",
+            "availableFte": 0,
+            "benchDays": 0
+          },
+          {
+            "personEid": "SYN-003",
+            "staffingStatus": "Bench",
+            "availableFte": 1,
+            "benchDays": 14
+          },
+          {
+            "personEid": "SYN-004",
+            "staffingStatus": "Staffed",
+            "assignmentId": "ASG-SYN-004",
+            "client": "Client Z",
+            "project": "Project C",
+            "start": "2026-10-01",
+            "end": "2027-01-15",
+            "allocation": 100,
+            "availabilityDate": "2027-01-15",
+            "availableFte": 0,
+            "benchDays": 0
+          },
+          {
+            "personEid": "SYN-005",
+            "staffingStatus": "Staffed",
+            "assignmentId": "ASG-SYN-005",
+            "client": "Client X",
+            "project": "Project D",
+            "start": "2026-10-01",
+            "end": "2027-06-30",
+            "allocation": 100,
+            "availabilityDate": "2027-06-30",
+            "availableFte": 0,
+            "benchDays": 0
+          },
+          {
+            "personEid": "SYN-006",
+            "staffingStatus": "Bench",
+            "availableFte": 1,
+            "benchDays": 14
+          },
+          {
+            "personEid": "SYN-007",
+            "staffingStatus": "Bench",
+            "availableFte": 1,
+            "benchDays": 14
+          },
+          {
+            "personEid": "SYN-008",
+            "staffingStatus": "Bench",
+            "availableFte": 1,
+            "benchDays": 14
+          },
+          {
+            "personEid": "SYN-009",
+            "staffingStatus": "Staffed",
+            "assignmentId": "ASG-SYN-009",
+            "client": "Client Y",
+            "project": "Project E",
+            "start": "2026-10-01",
+            "end": "2027-05-31",
+            "allocation": 100,
+            "availabilityDate": null,
+            "availableFte": 0,
+            "benchDays": 0
+          },
+          {
+            "personEid": "SYN-010",
+            "staffingStatus": "Staffed",
+            "assignmentId": "ASG-SYN-010",
+            "client": "Client Z",
+            "project": "Project F",
+            "start": "2026-10-01",
+            "end": "2027-04-30",
+            "allocation": 100,
+            "availabilityDate": "2027-04-30",
+            "availableFte": 0,
+            "benchDays": 0
+          },
+          {
+            "personEid": "SYN-011",
+            "staffingStatus": "Bench",
+            "availableFte": 1,
+            "benchDays": 14
+          },
+          {
+            "personEid": "SYN-012",
+            "staffingStatus": "Staffed",
+            "assignmentId": "ASG-SYN-012",
+            "client": "Client X",
+            "project": "Project G",
+            "start": "2026-10-01",
+            "end": "2027-05-15",
+            "allocation": 100,
+            "availabilityDate": "2027-05-15",
+            "availableFte": 0,
+            "benchDays": 0
+          }
+        ],
+        "demand": [
+          {
+            "opportunityId": "SYN-OPP-1",
+            "region": "US",
+            "requiredPopulation": "FDE",
+            "requiredLevel": "L5",
+            "requiredPeople": 3,
+            "requiredFte": 3,
+            "expectedStart": "2027-01-15",
+            "stage": "Open",
+            "probability": 70,
+            "matchingStatus": "No match"
+          },
+          {
+            "opportunityId": "SYN-OPP-2",
+            "region": "Canada",
+            "requiredPopulation": "AI Native",
+            "requiredLevel": "L5",
+            "requiredPeople": 2,
+            "requiredFte": 2,
+            "expectedStart": "2027-02-01",
+            "stage": "Open",
+            "probability": 70,
+            "matchingStatus": "No match"
+          },
+          {
+            "opportunityId": "SYN-OPP-3",
+            "region": "Mexico",
+            "requiredPopulation": "FDE",
+            "requiredLevel": "L5",
+            "requiredPeople": 1,
+            "requiredFte": 1,
+            "expectedStart": "2027-03-10",
+            "stage": "Open",
+            "probability": 70,
+            "matchingStatus": "No match"
+          },
+          {
+            "opportunityId": "SYN-OPP-4",
+            "region": "LATAM",
+            "requiredPopulation": "AI Native",
+            "requiredLevel": "L5",
+            "requiredPeople": 1,
+            "requiredFte": 1,
+            "expectedStart": "2027-03-20",
+            "stage": "Open",
+            "probability": 70,
+            "matchingStatus": "No match"
+          },
+          {
+            "opportunityId": "SYN-OPP-5",
+            "region": "US",
+            "requiredPopulation": "FDE",
+            "requiredLevel": "L5",
+            "requiredPeople": 2,
+            "requiredFte": 2,
+            "expectedStart": "2027-04-01",
+            "stage": "Closed",
+            "probability": 70,
+            "matchingStatus": "No match"
+          }
+        ],
+        "training": [],
+        "revenue": []
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "kind": "source-load",
+      "sourceLoad": {
+        "id": "syn-src-2-a",
+        "sourceName": "FDE Training Tracker",
+        "domains": [
+          "training"
+        ],
+        "sourceFileId": "synthetic-source-2-a.xlsx",
+        "reportingDate": "2026-12-04",
+        "loadTime": "2026-12-04T20:00:00Z",
+        "sourceStatus": "loaded",
+        "validationResult": {
+          "recordCount": 12,
+          "issues": []
+        },
+        "retainedSourceReference": null
+      },
+      "records": {
+        "people": [],
+        "staffing": [],
+        "demand": [],
+        "training": [
+          {
+            "personEid": "SYN-001",
+            "quarter": "FY27 Q2",
+            "location": "US",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "Module 3",
+            "stage": "Near Completion",
+            "targetMember": true,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-002",
+            "quarter": "FY27 Q2",
+            "location": "US",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "None",
+            "stage": "In Progress",
+            "targetMember": true,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-003",
+            "quarter": "FY27 Q2",
+            "location": "US",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "None",
+            "stage": "Not Started",
+            "targetMember": true,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-004",
+            "quarter": "FY27 Q2",
+            "location": "US",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "None",
+            "stage": "Not Started",
+            "targetMember": false,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-005",
+            "quarter": "FY27 Q2",
+            "location": "Canada",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "Module 3",
+            "stage": "Near Completion",
+            "targetMember": true,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-006",
+            "quarter": "FY27 Q2",
+            "location": "Canada",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "None",
+            "stage": "In Progress",
+            "targetMember": true,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-007",
+            "quarter": "FY27 Q2",
+            "location": "Canada",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "None",
+            "stage": "Not Started",
+            "targetMember": false,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-008",
+            "quarter": "FY27 Q2",
+            "location": "Mexico",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "None",
+            "stage": "Not Started",
+            "targetMember": true,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-009",
+            "quarter": "FY27 Q2",
+            "location": "Mexico",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "Module 3",
+            "stage": "Near Completion",
+            "targetMember": true,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-010",
+            "quarter": "FY27 Q2",
+            "location": "Mexico",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "None",
+            "stage": "Not Started",
+            "targetMember": false,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-011",
+            "quarter": "FY27 Q2",
+            "location": "LATAM",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "None",
+            "stage": "Not Started",
+            "targetMember": true,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          },
+          {
+            "personEid": "SYN-012",
+            "quarter": "FY27 Q2",
+            "location": "LATAM",
+            "requiredTraining": "Synthetic Certification",
+            "completedTraining": "None",
+            "stage": "Not Started",
+            "targetMember": false,
+            "membershipVersion": 1,
+            "commitmentDate": "2027-01-31",
+            "owner": "Synthetic Training Owner",
+            "followUp": "Scheduled",
+            "validationStatus": "Validated"
+          }
+        ],
+        "revenue": []
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "kind": "source-load",
+      "sourceLoad": {
+        "id": "syn-src-3-a",
+        "sourceName": "Revenue / Target Report",
+        "domains": [
+          "revenue"
+        ],
+        "sourceFileId": "synthetic-source-3-a.xlsx",
+        "reportingDate": "2026-12-04",
+        "loadTime": "2026-12-04T20:00:00Z",
+        "sourceStatus": "loaded",
+        "validationResult": {
+          "recordCount": 2,
+          "issues": []
+        },
+        "retainedSourceReference": null
+      },
+      "records": {
+        "people": [],
+        "staffing": [],
+        "demand": [],
+        "training": [],
+        "revenue": [
+          {
+            "period": "2026-12",
+            "assignment": "ASG",
+            "deliveryLead": "Synthetic Lead",
+            "revenuePoc": "Synthetic POC",
+            "leads": 3,
+            "submissionDate": "2026-12-03",
+            "submissionStatus": "Submitted",
+            "region": "US",
+            "eid": "SYN-001",
+            "project": "Project A",
+            "industry": "Synthetic Industry A",
+            "plan": 120000,
+            "actual": 100000,
+            "confirmedForecast": 40000,
+            "weightedForecast": 20000,
+            "target": 250000
+          },
+          {
+            "period": "2026-12",
+            "assignment": "ASG",
+            "deliveryLead": "Synthetic Lead",
+            "revenuePoc": "Synthetic POC",
+            "leads": 3,
+            "submissionDate": "2026-12-03",
+            "submissionStatus": "Submitted",
+            "region": "Canada",
+            "eid": "SYN-005",
+            "project": "Project D",
+            "industry": "Synthetic Industry B",
+            "plan": 60000,
+            "actual": 50000,
+            "confirmedForecast": 10000,
+            "weightedForecast": 5000,
+            "target": 100000
+          }
+        ]
+      }
+    }
+  ]
+}

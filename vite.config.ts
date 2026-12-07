@@ -1,0 +1,15 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import { viteSingleFile } from 'vite-plugin-singlefile';
+
+// One self-contained HTML file: scripts, styles and assets are inlined.
+export default defineConfig({
+  plugins: [react(), viteSingleFile()],
+  base: './',
+  build: {
+    target: 'es2022',
+    assetsInlineLimit: 100_000_000,
+    cssCodeSplit: false,
+    chunkSizeWarningLimit: 4000,
+  },
+});

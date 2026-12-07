@@ -1,0 +1,16 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+*.log
+.env*
+.DS_Store
+
+# Local business data and files derived from it must not be committed.
+/sample-data/Actual Data/
+
+# Spreadsheet lock files and locally exported dashboard archives.
+~$*
+fde-history*.json
+*-verification.json
+sample-data/Actual Data/

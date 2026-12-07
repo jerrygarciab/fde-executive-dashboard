@@ -1,0 +1,23 @@
+.detail-page, .tools { padding: 14px 18px 40px; max-width: 1860px; margin: 0 auto; }
+.tools { display: flex; flex-direction: column; gap: 14px; }
+.tools-head, .detail-head { display: flex; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: 10px; }
+.detail-head h1, .tools-head h1 { font-size: 22px; }
+.detail { display: flex; flex-direction: column; gap: 12px; }
+.detail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; align-items: start; }
+.table-wrap { overflow-x: auto; }
+table.data caption { text-align: left; font-weight: 700; color: var(--navy); padding: 4px 0; }
+.panel { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; }
+.panel h2 { font-size: 18px; }
+.panel h3 { font-size: 15px; }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.row label { font-weight: 600; }
+.row input[type='text'], .row input:not([type]), .row input[type='date'] { height: 32px; padding: 0 8px; border: 1.5px solid #6b7686; border-radius: 6px; min-width: 240px; }
+textarea { width: 100%; border: 1.5px solid #6b7686; border-radius: 6px; padding: 6px; font-family: ui-monospace, Menlo, monospace; font-size: 12px; }
+fieldset { border: 1px solid var(--line); border-radius: 6px; display: flex; flex-direction: column; gap: 8px; }
+.note { color: var(--muted); margin: 0; }
+.chart-box { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 8px; overflow-x: auto; }
+.panel > .btn, fieldset > .btn { align-self: flex-start; }
+.guide { border: 1px solid var(--line); border-radius: 6px; padding: 8px 12px; background: #f7f9fc; }
+.guide summary { cursor: pointer; font-weight: 700; color: var(--navy); }
+.guide-sheet h4 { margin: 8px 0 2px; }
+.guide-sheet ul { margin: 0; columns: 3; column-gap: 24px; padding-left: 18px; }
